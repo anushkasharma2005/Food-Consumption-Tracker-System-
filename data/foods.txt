@@ -1,0 +1,20 @@
+B,Cheddar Cheese,cheddar,cheese,100
+B,Hot Dogs,hot,dog,150
+B,Whole Milk,milk,whole,150
+B,Peanut Butter,peanut,butter,190
+B,Bread,white,bread,80
+B,Jelly,jelly,fruit,50
+C,Peanut Butter Sandwich,peanut,butter,sandwich,Bread:2;Peanut Butter:1
+C,Peanut Butter and Jelly Sandwich,peanut,butter,jelly,sandwich,Peanut Butter Sandwich:1;Jelly:1
+B,Egg,egg,yolk,200
+B,Jam,jam,pineapple,strawberry,mixed fruit,100
+B,Salted butter,butter,salted,180
+C,Bread butter jam sandwich,bread,butter,jam,sandwich,Bread:2;Jam:1;Salted butter:1
+C,cheese sandwich,cheese,sandwich,bread,Cheddar Cheese:1;Bread:2
+C,cheese sandwich and bread butter jam sandwich,cheese,sandwich,bread,butter,jam,cheese sandwich:1;Bread butter jam sandwich:2
+B,almonds,almond,nut,dry fruits,120
+C,milk and almonds,almond,milk,dry fruit,almonds:1;Whole Milk:1
+B,apple,apple,red,fruit,80
+B,banana,banana,yellow,fruit,70
+B,orange,orange,fruit,50
+C,fruit salad,salad,fruit,apple:2;banana:2;Jelly:3
